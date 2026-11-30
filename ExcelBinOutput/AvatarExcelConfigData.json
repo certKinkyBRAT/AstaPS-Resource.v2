@@ -67,6 +67,7 @@
     "scriptDataPathHash": "17851432353698653922"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "10314980359357223005",
     "gachaCardNameHash": "12747139955686762963",
     "id": 10000002,
@@ -121,11 +122,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "16932465350069898541",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_GIRL",
     "iconName": "UI_AvatarIcon_Ayaka",
     "featureTagGroupID": 10000002,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "3124765709174892267",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -140,6 +141,7 @@
     "scriptDataPathHash": "17851432353698653922"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "16752065597898697057",
     "gachaCardNameHash": "1458492028048423718",
     "id": 10000003,
@@ -194,11 +196,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "6842485809381527539",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_LADY",
     "iconName": "UI_AvatarIcon_Qin",
     "featureTagGroupID": 10000003,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "18268807823539277705",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -212,6 +214,7 @@
     "scriptDataPathHash": "3744219756526631032"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "13175549174031481850",
     "gachaCardNameHash": "16389562141951905377",
     "id": 10000005,
@@ -276,11 +279,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "13164176640566844108",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_BOY",
     "iconName": "UI_AvatarIcon_PlayerBoy",
     "featureTagGroupID": 10000005,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "1449215332620924469",
     "staminaRecoverSpeed": 25,
     "animatorConfigPathHash": "7754788227283632179",
@@ -293,6 +296,7 @@
     "scriptDataPathHash": "7535910857308706620"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "7052810707760791298",
     "gachaCardNameHash": "1537626303553825371",
     "id": 10000006,
@@ -347,11 +351,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "8213234242978580718",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_LADY",
     "iconName": "UI_AvatarIcon_Lisa",
     "featureTagGroupID": 10000006,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "14287379355643529415",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -365,6 +369,7 @@
     "scriptDataPathHash": "3744219756526631032"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "16299371761671938341",
     "gachaCardNameHash": "5550672473589148944",
     "id": 10000007,
@@ -429,11 +434,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "17458272224601963080",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_GIRL",
     "iconName": "UI_AvatarIcon_PlayerGirl",
     "featureTagGroupID": 10000007,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "11822490877730382508",
     "staminaRecoverSpeed": 25,
     "animatorConfigPathHash": "16171743178453298659",
@@ -446,6 +451,7 @@
     "scriptDataPathHash": "17851432353698653922"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "8840302408747133151",
     "gachaCardNameHash": "3504677867223677841",
     "id": 10000014,
@@ -500,11 +506,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "11180013598570385586",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_GIRL",
     "iconName": "UI_AvatarIcon_Barbara",
     "featureTagGroupID": 10000014,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "14389619506882816575",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -518,6 +524,7 @@
     "scriptDataPathHash": "17851432353698653922"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "9979670258434503632",
     "gachaCardNameHash": "12325340029891966630",
     "id": 10000015,
@@ -572,11 +579,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "1735526691212567891",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_MALE",
     "iconName": "UI_AvatarIcon_Kaeya",
     "featureTagGroupID": 10000015,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "2063047625762568930",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -590,6 +597,7 @@
     "scriptDataPathHash": "5593123940503998067"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "10780800395626093136",
     "gachaCardNameHash": "9867233963574776072",
     "id": 10000016,
@@ -644,11 +652,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "2872880340079839612",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_MALE",
     "iconName": "UI_AvatarIcon_Diluc",
     "featureTagGroupID": 10000016,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "9374349807992523731",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -663,6 +671,7 @@
     "scriptDataPathHash": "5593123940503998067"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "5604646037017378902",
     "gachaCardNameHash": "13368911046608024555",
     "id": 10000020,
@@ -717,11 +726,11 @@
       "AVATAR_TAG_HEXENZIRKEL"
     ],
     "KOKPFLNIEFM": "4119339819918465206",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_BOY",
     "iconName": "UI_AvatarIcon_Razor",
     "featureTagGroupID": 10000020,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "17437585659660184504",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -736,6 +745,7 @@
     "scriptDataPathHash": "7535910857308706620"
   },
   {
+    "elementMastery": 125,
     "isRangeAttack": true,
     "manekinPathHash": "7065838325545401669",
     "gachaCardNameHash": "232613465258548949",
@@ -790,11 +800,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "478607761991697274",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_GIRL",
     "iconName": "UI_AvatarIcon_Ambor",
     "featureTagGroupID": 10000021,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "5704198106934966290",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -808,6 +818,7 @@
     "scriptDataPathHash": "17851432353698653922"
   },
   {
+    "elementMastery": 125,
     "isRangeAttack": true,
     "manekinPathHash": "8052623368529151070",
     "gachaCardNameHash": "8585725353302722251",
@@ -863,11 +874,11 @@
       "AVATAR_TAG_HEXENZIRKEL"
     ],
     "KOKPFLNIEFM": "7558610063426569574",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_BOY",
     "iconName": "UI_AvatarIcon_Venti",
     "featureTagGroupID": 10000022,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "1633377270146945722",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -881,6 +892,7 @@
     "scriptDataPathHash": "7535910857308706620"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "15041201779312024958",
     "gachaCardNameHash": "4877305697656108051",
     "id": 10000023,
@@ -935,11 +947,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "5090147452579768760",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_GIRL",
     "iconName": "UI_AvatarIcon_Xiangling",
     "featureTagGroupID": 10000023,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "13167922441904046509",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -954,6 +966,7 @@
     "scriptDataPathHash": "17851432353698653922"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "878455624795319455",
     "gachaCardNameHash": "12599592939778045517",
     "id": 10000024,
@@ -1008,11 +1021,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "17831014742039348581",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_LADY",
     "iconName": "UI_AvatarIcon_Beidou",
     "featureTagGroupID": 10000024,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "617024536768883659",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -1026,6 +1039,7 @@
     "scriptDataPathHash": "3744219756526631032"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "15446380365141053284",
     "gachaCardNameHash": "16196518402033192866",
     "id": 10000025,
@@ -1080,11 +1094,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "1346031182163478052",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_BOY",
     "iconName": "UI_AvatarIcon_Xingqiu",
     "featureTagGroupID": 10000025,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "14973036434779072414",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -1098,6 +1112,7 @@
     "scriptDataPathHash": "7535910857308706620"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "9823848429614227215",
     "gachaCardNameHash": "16577278231181968444",
     "id": 10000026,
@@ -1152,11 +1167,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "7847154913577871726",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_BOY",
     "iconName": "UI_AvatarIcon_Xiao",
     "featureTagGroupID": 10000026,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "4900528207902818116",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -1171,6 +1186,7 @@
     "scriptDataPathHash": "7535910857308706620"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "2880489763397437293",
     "gachaCardNameHash": "1086610502260389601",
     "id": 10000027,
@@ -1225,11 +1241,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "16052606641558656398",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_LADY",
     "iconName": "UI_AvatarIcon_Ningguang",
     "featureTagGroupID": 10000027,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "6491556683375786045",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -1244,6 +1260,7 @@
     "scriptDataPathHash": "3744219756526631032"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "13486451984189584543",
     "gachaCardNameHash": "8689746008065987131",
     "id": 10000029,
@@ -1298,11 +1315,11 @@
       "AVATAR_TAG_HEXENZIRKEL"
     ],
     "KOKPFLNIEFM": "3691705136414498996",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_LOLI",
     "iconName": "UI_AvatarIcon_Klee",
     "featureTagGroupID": 10000029,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "15403434597812853216",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -1317,6 +1334,7 @@
     "scriptDataPathHash": "1848978244376883498"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "1393979986808340580",
     "gachaCardNameHash": "4279366791953974528",
     "id": 10000030,
@@ -1370,11 +1388,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "13145929178819511212",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_MALE",
     "iconName": "UI_AvatarIcon_Zhongli",
     "featureTagGroupID": 10000030,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "14244954019526881420",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -1388,6 +1406,7 @@
     "scriptDataPathHash": "5593123940503998067"
   },
   {
+    "elementMastery": 125,
     "isRangeAttack": true,
     "manekinPathHash": "13572548078880211242",
     "gachaCardNameHash": "14338933662955775589",
@@ -1443,11 +1462,11 @@
       "AVATAR_TAG_HEXENZIRKEL"
     ],
     "KOKPFLNIEFM": "6154831228802682641",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_GIRL",
     "iconName": "UI_AvatarIcon_Fischl",
     "featureTagGroupID": 10000031,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "8840524730179996120",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -1462,6 +1481,7 @@
     "scriptDataPathHash": "17851432353698653922"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "6884390545207854367",
     "gachaCardNameHash": "14669547126519428677",
     "id": 10000032,
@@ -1516,11 +1536,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "17060848966244165791",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_BOY",
     "iconName": "UI_AvatarIcon_Bennett",
     "featureTagGroupID": 10000032,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "14166687363764695969",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -1534,6 +1554,7 @@
     "scriptDataPathHash": "7535910857308706620"
   },
   {
+    "elementMastery": 125,
     "isRangeAttack": true,
     "manekinPathHash": "14053808398254734431",
     "gachaCardNameHash": "6534714360887444649",
@@ -1589,11 +1610,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "313788249693385670",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_MALE",
     "iconName": "UI_AvatarIcon_Tartaglia",
     "featureTagGroupID": 10000033,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "10510184911321678077",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -1608,6 +1629,7 @@
     "scriptDataPathHash": "5593123940503998067"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "13591590955921817951",
     "gachaCardNameHash": "3465980846981338274",
     "id": 10000034,
@@ -1662,11 +1684,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "4564881909669951112",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_GIRL",
     "iconName": "UI_AvatarIcon_Noel",
     "featureTagGroupID": 10000034,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "17290783824253751603",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -1681,6 +1703,7 @@
     "scriptDataPathHash": "17851432353698653922"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "15482189127569577707",
     "gachaCardNameHash": "2869728315952361294",
     "id": 10000035,
@@ -1735,11 +1758,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "18390279749635039695",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_LOLI",
     "iconName": "UI_AvatarIcon_Qiqi",
     "featureTagGroupID": 10000035,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "10823026735912811215",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -1753,6 +1776,7 @@
     "scriptDataPathHash": "1848978244376883498"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "5301583890125754780",
     "gachaCardNameHash": "15206432534107706264",
     "id": 10000036,
@@ -1807,11 +1831,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "14556450550832759902",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_BOY",
     "iconName": "UI_AvatarIcon_Chongyun",
     "featureTagGroupID": 10000036,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "18346732754206180458",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -1826,6 +1850,7 @@
     "scriptDataPathHash": "7535910857308706620"
   },
   {
+    "elementMastery": 125,
     "isRangeAttack": true,
     "manekinPathHash": "810910779524851365",
     "gachaCardNameHash": "17138180926800139720",
@@ -1881,11 +1906,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "4526382454045171994",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_GIRL",
     "iconName": "UI_AvatarIcon_Ganyu",
     "featureTagGroupID": 10000037,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "10200208545766997917",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -1900,6 +1925,7 @@
     "scriptDataPathHash": "17851432353698653922"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "15212223670105789092",
     "gachaCardNameHash": "7114051280740842610",
     "id": 10000038,
@@ -1954,11 +1980,11 @@
       "AVATAR_TAG_HEXENZIRKEL"
     ],
     "KOKPFLNIEFM": "12296377917535894307",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_BOY",
     "iconName": "UI_AvatarIcon_Albedo",
     "featureTagGroupID": 10000038,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "2380181569581399577",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -1973,6 +1999,7 @@
     "scriptDataPathHash": "7535910857308706620"
   },
   {
+    "elementMastery": 125,
     "isRangeAttack": true,
     "manekinPathHash": "10822425888043800588",
     "gachaCardNameHash": "18097321909214411278",
@@ -2028,11 +2055,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "13717461656093973514",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_LOLI",
     "iconName": "UI_AvatarIcon_Diona",
     "featureTagGroupID": 10000039,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "14566584393238465679",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -2046,6 +2073,7 @@
     "scriptDataPathHash": "1848978244376883498"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "6212670646083812937",
     "gachaCardNameHash": "1152441217572531094",
     "id": 10000041,
@@ -2099,11 +2127,11 @@
       "AVATAR_TAG_HEXENZIRKEL"
     ],
     "KOKPFLNIEFM": "2374884641122952281",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_GIRL",
     "iconName": "UI_AvatarIcon_Mona",
     "featureTagGroupID": 10000041,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "11090204911400390001",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -2117,6 +2145,7 @@
     "scriptDataPathHash": "17851432353698653922"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "6811784296882717583",
     "gachaCardNameHash": "14929910516096025630",
     "id": 10000042,
@@ -2171,11 +2200,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "3791146257172850257",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_GIRL",
     "iconName": "UI_AvatarIcon_Keqing",
     "featureTagGroupID": 10000042,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "16207613741078673301",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -2190,6 +2219,7 @@
     "scriptDataPathHash": "17851432353698653922"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "16987625295172198403",
     "gachaCardNameHash": "16593232668369852853",
     "id": 10000043,
@@ -2243,11 +2273,11 @@
       "AVATAR_TAG_HEXENZIRKEL"
     ],
     "KOKPFLNIEFM": "3796231920426728136",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_GIRL",
     "iconName": "UI_AvatarIcon_Sucrose",
     "featureTagGroupID": 10000043,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "5115272498800745963",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -2261,6 +2291,7 @@
     "scriptDataPathHash": "17851432353698653922"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "6773378644315939322",
     "gachaCardNameHash": "6855903429148145698",
     "id": 10000044,
@@ -2315,11 +2346,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "9440679557225571585",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_GIRL",
     "iconName": "UI_AvatarIcon_Xinyan",
     "featureTagGroupID": 10000044,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "9044812463302819049",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -2334,6 +2365,7 @@
     "scriptDataPathHash": "17851432353698653922"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "4969272653383844119",
     "gachaCardNameHash": "11693918419545566156",
     "id": 10000045,
@@ -2388,11 +2420,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "14538423002869160965",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_LADY",
     "iconName": "UI_AvatarIcon_Rosaria",
     "featureTagGroupID": 10000045,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "238637093341388431",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -2407,6 +2439,7 @@
     "scriptDataPathHash": "3744219756526631032"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "18107394324678758138",
     "gachaCardNameHash": "11608331368492836072",
     "id": 10000046,
@@ -2461,11 +2494,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "4160435705162016291",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_GIRL",
     "iconName": "UI_AvatarIcon_Hutao",
     "featureTagGroupID": 10000046,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "673890551631507546",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -2480,6 +2513,7 @@
     "scriptDataPathHash": "17851432353698653922"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "17888060824724456623",
     "gachaCardNameHash": "1460850770816805667",
     "id": 10000047,
@@ -2534,11 +2568,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "4975904732025136974",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_BOY",
     "iconName": "UI_AvatarIcon_Kazuha",
     "featureTagGroupID": 10000047,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "5156196381719149781",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -2552,6 +2586,7 @@
     "scriptDataPathHash": "7535910857308706620"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "16021921250094786501",
     "gachaCardNameHash": "643725160498758567",
     "id": 10000048,
@@ -2606,11 +2641,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "676472319517321016",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_GIRL",
     "iconName": "UI_AvatarIcon_Feiyan",
     "featureTagGroupID": 10000048,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "10009826265420880078",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -2664,7 +2699,7 @@
     ],
     "ICHCEGHCFJE": 1813152017,
     "skillDepotId": 4901,
-    "criticalHurt": 1.0,
+    "criticalHurt": 1,
     "deformationMeshPathHash": "16843554909179268631",
     "firstPropPriority": "FIGHT_PROP_CRITICAL",
     "initialWeapon": 15101,
@@ -2681,11 +2716,11 @@
     ],
     "KOKPFLNIEFM": "3657790736666690486",
     "chargeEfficiency": 1,
-    "elementMastery": 125,
+    "elementMastery": 200,
     "bodyType": "BODY_GIRL",
     "iconName": "UI_AvatarIcon_Yoimiya",
     "featureTagGroupID": 10000049,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "10925015685120506453",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -2700,6 +2735,7 @@
     "scriptDataPathHash": "17851432353698653922"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "11640998456862239832",
     "gachaCardNameHash": "9330999836486448928",
     "id": 10000050,
@@ -2754,11 +2790,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "1587013470658831542",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_MALE",
     "iconName": "UI_AvatarIcon_Tohma",
     "featureTagGroupID": 10000050,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "6500834209389268388",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -2772,6 +2808,7 @@
     "scriptDataPathHash": "5593123940503998067"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "14153865416552707989",
     "gachaCardNameHash": "8251113761301584238",
     "id": 10000051,
@@ -2826,11 +2863,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "13516278144663503964",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_LADY",
     "iconName": "UI_AvatarIcon_Eula",
     "featureTagGroupID": 10000051,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "7786440602682228296",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -2845,6 +2882,7 @@
     "scriptDataPathHash": "3744219756526631032"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "16197564366020915765",
     "gachaCardNameHash": "10114195365478422355",
     "id": 10000052,
@@ -2899,11 +2937,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "16457095287874121897",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_LADY",
     "iconName": "UI_AvatarIcon_Shougun",
     "featureTagGroupID": 10000052,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "4999206106676525783",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -2918,6 +2956,7 @@
     "scriptDataPathHash": "3744219756526631032"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "3695172172875992357",
     "gachaCardNameHash": "6852313632750217980",
     "id": 10000053,
@@ -2972,11 +3011,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "13431631682298069086",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_LOLI",
     "iconName": "UI_AvatarIcon_Sayu",
     "featureTagGroupID": 10000053,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "14822790541182172747",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -2992,6 +3031,7 @@
     "scriptDataPathHash": "1848978244376883498"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "4022235357471585956",
     "gachaCardNameHash": "635258713961495201",
     "id": 10000054,
@@ -3045,11 +3085,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "10695862485939923389",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_GIRL",
     "iconName": "UI_AvatarIcon_Kokomi",
     "featureTagGroupID": 10000054,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "16301935936819914974",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -3063,6 +3103,7 @@
     "scriptDataPathHash": "17851432353698653922"
   },
   {
+    "elementMastery": 125,
     "isRangeAttack": true,
     "manekinPathHash": "1566644902420865740",
     "gachaCardNameHash": "16851414480522768232",
@@ -3118,11 +3159,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "13590329481984389731",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_BOY",
     "iconName": "UI_AvatarIcon_Gorou",
     "featureTagGroupID": 10000055,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "11448399167493657699",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -3136,6 +3177,7 @@
     "scriptDataPathHash": "7535910857308706620"
   },
   {
+    "elementMastery": 125,
     "isRangeAttack": true,
     "manekinPathHash": "4800132101909866555",
     "gachaCardNameHash": "7787805820518484876",
@@ -3191,11 +3233,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "8048380361343962681",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_LADY",
     "iconName": "UI_AvatarIcon_Sara",
     "featureTagGroupID": 10000056,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "11612900350396110528",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -3209,6 +3251,7 @@
     "scriptDataPathHash": "3744219756526631032"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "8554881106860624061",
     "gachaCardNameHash": "5463599477642112619",
     "id": 10000057,
@@ -3263,11 +3306,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "17109990723437660528",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_MALE",
     "iconName": "UI_AvatarIcon_Itto",
     "featureTagGroupID": 10000057,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "8483549415124485554",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -3282,6 +3325,7 @@
     "scriptDataPathHash": "5593123940503998067"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "3738980763776706866",
     "gachaCardNameHash": "2686292731250842787",
     "id": 10000058,
@@ -3336,11 +3380,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "11746012323041005462",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_LADY",
     "iconName": "UI_AvatarIcon_Yae",
     "featureTagGroupID": 10000058,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "2888993010574836720",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -3355,6 +3399,7 @@
     "scriptDataPathHash": "3744219756526631032"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "11552116061669266808",
     "gachaCardNameHash": "15912907730676502699",
     "id": 10000059,
@@ -3409,11 +3454,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "3243786170723465118",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_BOY",
     "iconName": "UI_AvatarIcon_Heizo",
     "featureTagGroupID": 10000059,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "11616457786427774666",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -3428,6 +3473,7 @@
     "scriptDataPathHash": "7535910857308706620"
   },
   {
+    "elementMastery": 125,
     "isRangeAttack": true,
     "manekinPathHash": "4336351707608746335",
     "gachaCardNameHash": "1330698280040424975",
@@ -3483,11 +3529,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "18070100267759213831",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_LADY",
     "iconName": "UI_AvatarIcon_Yelan",
     "featureTagGroupID": 10000060,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "11229527507627575254",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -3502,6 +3548,7 @@
     "scriptDataPathHash": "3744219756526631032"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "17443862925650268498",
     "gachaCardNameHash": "1268669527468765825",
     "id": 10000061,
@@ -3555,11 +3602,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "2420168379355085879",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_GIRL",
     "iconName": "UI_AvatarIcon_Momoka",
     "featureTagGroupID": 10000061,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "13674559727778060026",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -3573,6 +3620,7 @@
     "scriptDataPathHash": "17851432353698653922"
   },
   {
+    "elementMastery": 125,
     "isRangeAttack": true,
     "manekinPathHash": "17651853359000916862",
     "gachaCardNameHash": "2451083943706830755",
@@ -3628,11 +3676,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "6764738438348652616",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_GIRL",
     "iconName": "UI_AvatarIcon_Aloy",
     "featureTagGroupID": 10000062,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "2921463317665759128",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -3647,6 +3695,7 @@
     "scriptDataPathHash": "17851432353698653922"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "6276796366205445844",
     "gachaCardNameHash": "12201318973846706835",
     "id": 10000063,
@@ -3701,11 +3750,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "17293845908373695380",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_LADY",
     "iconName": "UI_AvatarIcon_Shenhe",
     "featureTagGroupID": 10000063,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "5230390790852908273",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -3719,6 +3768,7 @@
     "scriptDataPathHash": "3744219756526631032"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "10495442114346454865",
     "gachaCardNameHash": "14287333017877274592",
     "id": 10000064,
@@ -3773,11 +3823,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "18027229185994998048",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_GIRL",
     "iconName": "UI_AvatarIcon_Yunjin",
     "featureTagGroupID": 10000064,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "12401541448019753191",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -3791,6 +3841,7 @@
     "scriptDataPathHash": "17851432353698653922"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "7295583152646941664",
     "gachaCardNameHash": "8055833940711319207",
     "id": 10000065,
@@ -3845,11 +3896,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "983562019430977523",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_GIRL",
     "iconName": "UI_AvatarIcon_Shinobu",
     "featureTagGroupID": 10000065,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "17225366920239667013",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -3863,6 +3914,7 @@
     "scriptDataPathHash": "17851432353698653922"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "1590581394600005253",
     "gachaCardNameHash": "6873251344741373436",
     "id": 10000066,
@@ -3917,11 +3969,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "7972531599440194669",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_MALE",
     "iconName": "UI_AvatarIcon_Ayato",
     "featureTagGroupID": 10000066,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "11571226422551562814",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -3936,6 +3988,7 @@
     "scriptDataPathHash": "5593123940503998067"
   },
   {
+    "elementMastery": 125,
     "isRangeAttack": true,
     "manekinPathHash": "2680877623768708709",
     "gachaCardNameHash": "1326456930934265347",
@@ -3991,11 +4044,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "6450494304771326947",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_GIRL",
     "iconName": "UI_AvatarIcon_Collei",
     "featureTagGroupID": 10000067,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "15415984980125717251",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -4009,6 +4062,7 @@
     "scriptDataPathHash": "17851432353698653922"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "5780426159217927703",
     "gachaCardNameHash": "2960006070829273277",
     "id": 10000068,
@@ -4063,11 +4117,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "17238516443168178128",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_LOLI",
     "iconName": "UI_AvatarIcon_Dori",
     "featureTagGroupID": 10000068,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "16365664490027990660",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -4083,6 +4137,7 @@
     "scriptDataPathHash": "1848978244376883498"
   },
   {
+    "elementMastery": 125,
     "isRangeAttack": true,
     "manekinPathHash": "17426105676319254076",
     "gachaCardNameHash": "3002799591618685965",
@@ -4138,11 +4193,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "13255740857284327863",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_BOY",
     "iconName": "UI_AvatarIcon_Tighnari",
     "featureTagGroupID": 10000069,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "9698606932440207759",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -4157,6 +4212,7 @@
     "scriptDataPathHash": "7535910857308706620"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "9563495110220494341",
     "gachaCardNameHash": "14677468967445920779",
     "id": 10000070,
@@ -4211,11 +4267,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "6354329449499492771",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_GIRL",
     "iconName": "UI_AvatarIcon_Nilou",
     "featureTagGroupID": 10000070,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "12661694115791120903",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -4229,6 +4285,7 @@
     "scriptDataPathHash": "17851432353698653922"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "4101634894001029680",
     "gachaCardNameHash": "263399883410047822",
     "id": 10000071,
@@ -4283,11 +4340,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "15657388929768311934",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_BOY",
     "iconName": "UI_AvatarIcon_Cyno",
     "featureTagGroupID": 10000071,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "11730787368031456864",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -4302,6 +4359,7 @@
     "scriptDataPathHash": "7535910857308706620"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "12528889170069234718",
     "gachaCardNameHash": "7645311900147576177",
     "id": 10000072,
@@ -4356,11 +4414,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "9714352262746639041",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_LADY",
     "iconName": "UI_AvatarIcon_Candace",
     "featureTagGroupID": 10000072,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "6274000944851673056",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -4374,6 +4432,7 @@
     "scriptDataPathHash": "3744219756526631032"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "4605348886372790911",
     "gachaCardNameHash": "11900023917620006655",
     "id": 10000073,
@@ -4428,11 +4487,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "1256981883157016039",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_LOLI",
     "iconName": "UI_AvatarIcon_Nahida",
     "featureTagGroupID": 10000073,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "7670489176450822909",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -4447,6 +4506,7 @@
     "scriptDataPathHash": "1848978244376883498"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "15992548000455942988",
     "gachaCardNameHash": "9677340736825540831",
     "id": 10000074,
@@ -4500,11 +4560,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "6199066523254213661",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_GIRL",
     "iconName": "UI_AvatarIcon_Layla",
     "featureTagGroupID": 10000074,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "11402650537160999881",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -4518,6 +4578,7 @@
     "scriptDataPathHash": "17851432353698653922"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "9507362657214146851",
     "gachaCardNameHash": "15207342994011728145",
     "id": 10000075,
@@ -4572,11 +4633,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "2838062018986329314",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_BOY",
     "iconName": "UI_AvatarIcon_Wanderer",
     "featureTagGroupID": 10000075,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "1193927649272196557",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -4591,6 +4652,7 @@
     "scriptDataPathHash": "7535910857308706620"
   },
   {
+    "elementMastery": 125,
     "isRangeAttack": true,
     "manekinPathHash": "10095789739465780892",
     "gachaCardNameHash": "156247647045926768",
@@ -4646,11 +4708,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "8852599606742566424",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_GIRL",
     "iconName": "UI_AvatarIcon_Faruzan",
     "featureTagGroupID": 10000076,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "12357233237256528402",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -4664,6 +4726,7 @@
     "scriptDataPathHash": "17851432353698653922"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "6315315086166320489",
     "gachaCardNameHash": "6738747805805675547",
     "id": 10000077,
@@ -4718,11 +4781,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "18011339913405984431",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_LOLI",
     "iconName": "UI_AvatarIcon_Yaoyao",
     "featureTagGroupID": 10000077,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "882375057787387400",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -4736,6 +4799,7 @@
     "scriptDataPathHash": "1848978244376883498"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "4660422923776733389",
     "gachaCardNameHash": "15770803725245135387",
     "id": 10000078,
@@ -4790,11 +4854,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "7521129200934653862",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_MALE",
     "iconName": "UI_AvatarIcon_Alhatham",
     "featureTagGroupID": 10000078,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "1333207370521877962",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -4809,6 +4873,7 @@
     "scriptDataPathHash": "5593123940503998067"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "1008257926505496492",
     "gachaCardNameHash": "8345482438392139352",
     "id": 10000079,
@@ -4863,11 +4928,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "14547664366308890382",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_LADY",
     "iconName": "UI_AvatarIcon_Dehya",
     "featureTagGroupID": 10000079,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "13644160915894566735",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -4882,6 +4947,7 @@
     "scriptDataPathHash": "3744219756526631032"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "6271348178207312921",
     "gachaCardNameHash": "10972195362024532478",
     "id": 10000080,
@@ -4936,11 +5002,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "16527657298621785562",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_BOY",
     "iconName": "UI_AvatarIcon_Mika",
     "featureTagGroupID": 10000080,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "11465773922362565453",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -4954,6 +5020,7 @@
     "scriptDataPathHash": "7535910857308706620"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "4798074835528680698",
     "gachaCardNameHash": "7227791014462815429",
     "id": 10000081,
@@ -5007,11 +5074,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "15209037275041290916",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_MALE",
     "iconName": "UI_AvatarIcon_Kaveh",
     "featureTagGroupID": 10000081,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "12328537608678445652",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -5025,6 +5092,7 @@
     "scriptDataPathHash": "5593123940503998067"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "9198702494405162587",
     "gachaCardNameHash": "14168073557884874236",
     "id": 10000082,
@@ -5079,11 +5147,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "15958036873266064105",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_MALE",
     "iconName": "UI_AvatarIcon_Baizhuer",
     "featureTagGroupID": 10000082,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "17236911789845687547",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -5097,6 +5165,7 @@
     "scriptDataPathHash": "5593123940503998067"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "8246668950735769556",
     "gachaCardNameHash": "14048915341200477122",
     "id": 10000083,
@@ -5151,11 +5220,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "9318307854463221829",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_GIRL",
     "iconName": "UI_AvatarIcon_Linette",
     "featureTagGroupID": 10000083,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "13088269178181423294",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -5170,6 +5239,7 @@
     "scriptDataPathHash": "17851432353698653922"
   },
   {
+    "elementMastery": 125,
     "isRangeAttack": true,
     "manekinPathHash": "9517571670576927638",
     "gachaCardNameHash": "10735732055670124136",
@@ -5225,11 +5295,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "400895062473277163",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_BOY",
     "iconName": "UI_AvatarIcon_Liney",
     "featureTagGroupID": 10000084,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "2636521101539330321",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -5244,6 +5314,7 @@
     "scriptDataPathHash": "7535910857308706620"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "9274915175593021524",
     "gachaCardNameHash": "15456826855650338875",
     "id": 10000085,
@@ -5298,11 +5369,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "10526136447458047905",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_BOY",
     "iconName": "UI_AvatarIcon_Freminet",
     "featureTagGroupID": 10000085,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "9351566111555835341",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -5317,6 +5388,7 @@
     "scriptDataPathHash": "7535910857308706620"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "2100564656836494955",
     "gachaCardNameHash": "3499077273207854705",
     "id": 10000086,
@@ -5371,11 +5443,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "17372126600059091701",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_MALE",
     "iconName": "UI_AvatarIcon_Wriothesley",
     "featureTagGroupID": 10000086,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "1305514177480617194",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -5390,6 +5462,7 @@
     "scriptDataPathHash": "5593123940503998067"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "17806106685485741779",
     "gachaCardNameHash": "6453041972951603011",
     "id": 10000087,
@@ -5444,11 +5517,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "5616918039222364393",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_MALE",
     "iconName": "UI_AvatarIcon_Neuvillette",
     "featureTagGroupID": 10000087,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "15674675238672210167",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -5463,6 +5536,7 @@
     "scriptDataPathHash": "5593123940503998067"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "754432543877877610",
     "gachaCardNameHash": "16771348079033400472",
     "id": 10000088,
@@ -5517,11 +5591,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "11949586907407267314",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_GIRL",
     "iconName": "UI_AvatarIcon_Charlotte",
     "featureTagGroupID": 10000088,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "8893585884758389639",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -5535,6 +5609,7 @@
     "scriptDataPathHash": "17851432353698653922"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "17696706566919821108",
     "gachaCardNameHash": "5877114687677669889",
     "id": 10000089,
@@ -5589,11 +5664,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "7660428007389001669",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_GIRL",
     "iconName": "UI_AvatarIcon_Furina",
     "featureTagGroupID": 10000089,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "15875453035846787843",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -5608,6 +5683,7 @@
     "scriptDataPathHash": "17851432353698653922"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "13376447639116848815",
     "gachaCardNameHash": "3182178972496392485",
     "id": 10000090,
@@ -5661,11 +5737,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "16360005804994821117",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_GIRL",
     "iconName": "UI_AvatarIcon_Chevreuse",
     "featureTagGroupID": 10000090,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "2967957923885184258",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -5679,6 +5755,7 @@
     "scriptDataPathHash": "17851432353698653922"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "3316378900855246486",
     "gachaCardNameHash": "7837039811207375194",
     "id": 10000091,
@@ -5733,11 +5810,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "11015396248401395962",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_LADY",
     "iconName": "UI_AvatarIcon_Navia",
     "featureTagGroupID": 10000091,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "4148999458672946188",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -5752,6 +5829,7 @@
     "scriptDataPathHash": "3744219756526631032"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "13180735286547536803",
     "gachaCardNameHash": "17092094450070099715",
     "id": 10000092,
@@ -5806,11 +5884,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "8188295525513500431",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_BOY",
     "iconName": "UI_AvatarIcon_Gaming",
     "featureTagGroupID": 10000092,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "18121719047104832445",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -5825,6 +5903,7 @@
     "scriptDataPathHash": "7535910857308706620"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "7004837435956958048",
     "gachaCardNameHash": "13150214660730320539",
     "id": 10000093,
@@ -5879,11 +5958,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "503373973516816828",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_LADY",
     "iconName": "UI_AvatarIcon_Liuyun",
     "featureTagGroupID": 10000093,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "11447859349217951730",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -5897,6 +5976,7 @@
     "scriptDataPathHash": "3744219756526631032"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "5164384039825260980",
     "gachaCardNameHash": "7802871161484986121",
     "id": 10000094,
@@ -5951,11 +6031,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "13802281408234894017",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_GIRL",
     "iconName": "UI_AvatarIcon_Chiori",
     "featureTagGroupID": 10000094,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "412797143627194640",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -5970,6 +6050,7 @@
     "scriptDataPathHash": "17851432353698653922"
   },
   {
+    "elementMastery": 125,
     "isRangeAttack": true,
     "manekinPathHash": "14840922205346459039",
     "gachaCardNameHash": "13904186676905496798",
@@ -6024,11 +6105,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "3806578977122590623",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_LOLI",
     "iconName": "UI_AvatarIcon_Sigewinne",
     "featureTagGroupID": 10000095,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "1793388344406431360",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -6042,6 +6123,7 @@
     "scriptDataPathHash": "1848978244376883498"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "4793711195998280580",
     "gachaCardNameHash": "14287503478344181327",
     "id": 10000096,
@@ -6096,11 +6178,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "15991055627821371865",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_LADY",
     "iconName": "UI_AvatarIcon_Arlecchino",
     "featureTagGroupID": 10000096,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "6187279492190323427",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -6115,6 +6197,7 @@
     "scriptDataPathHash": "3744219756526631032"
   },
   {
+    "elementMastery": 125,
     "isRangeAttack": true,
     "manekinPathHash": "10906213257684568365",
     "gachaCardNameHash": "17247852536373273360",
@@ -6170,11 +6253,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "15978410630013818175",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_BOY",
     "iconName": "UI_AvatarIcon_Sethos",
     "featureTagGroupID": 10000097,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "4778759110608569967",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -6189,6 +6272,7 @@
     "scriptDataPathHash": "7535910857308706620"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "14433886672640659248",
     "gachaCardNameHash": "1060268870800810140",
     "id": 10000098,
@@ -6243,11 +6327,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "8251018843814034230",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_LADY",
     "iconName": "UI_AvatarIcon_Clorinde",
     "featureTagGroupID": 10000098,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "3474520799081772660",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -6262,6 +6346,7 @@
     "scriptDataPathHash": "3744219756526631032"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "16037578428631942422",
     "gachaCardNameHash": "8030274839432457541",
     "id": 10000099,
@@ -6316,11 +6401,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "7177246418676384850",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_GIRL",
     "iconName": "UI_AvatarIcon_Emilie",
     "featureTagGroupID": 10000099,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "1887919175626405849",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -6335,6 +6420,7 @@
     "scriptDataPathHash": "17851432353698653922"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "9299046541169559346",
     "gachaCardNameHash": "2080178792143839012",
     "id": 10000100,
@@ -6389,11 +6475,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "5135595411257371656",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_LOLI",
     "iconName": "UI_AvatarIcon_Kachina",
     "featureTagGroupID": 10000100,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "15137423085276332210",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -6408,6 +6494,7 @@
     "scriptDataPathHash": "1848978244376883498"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "6034638509116748749",
     "gachaCardNameHash": "6626614723982706422",
     "id": 10000101,
@@ -6462,11 +6549,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "17563027835277118452",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_BOY",
     "iconName": "UI_AvatarIcon_Kinich",
     "featureTagGroupID": 10000101,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "108876095902106811",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -6481,6 +6568,7 @@
     "scriptDataPathHash": "7535910857308706620"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "5240459047496201802",
     "gachaCardNameHash": "9803738442393444629",
     "id": 10000102,
@@ -6535,11 +6623,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "640038879781486283",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_GIRL",
     "iconName": "UI_AvatarIcon_Mualani",
     "featureTagGroupID": 10000102,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "3245570352411121777",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -6555,6 +6643,7 @@
     "scriptDataPathHash": "17851432353698653922"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "15120606514166141766",
     "gachaCardNameHash": "16603084253945045149",
     "id": 10000103,
@@ -6609,11 +6698,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "15442804076033902789",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_LADY",
     "iconName": "UI_AvatarIcon_Xilonen",
     "featureTagGroupID": 10000103,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "7374931584864040563",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -6628,6 +6717,7 @@
     "scriptDataPathHash": "3744219756526631032"
   },
   {
+    "elementMastery": 125,
     "isRangeAttack": true,
     "manekinPathHash": "3583548347764692757",
     "gachaCardNameHash": "3503001905269771978",
@@ -6683,11 +6773,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "5640940805521481150",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_LADY",
     "iconName": "UI_AvatarIcon_Chasca",
     "featureTagGroupID": 10000104,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "16369298928170055624",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -6703,6 +6793,7 @@
     "scriptDataPathHash": "3744219756526631032"
   },
   {
+    "elementMastery": 125,
     "isRangeAttack": true,
     "manekinPathHash": "8663406341059081590",
     "gachaCardNameHash": "7189318792696651816",
@@ -6758,11 +6849,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "7876789542946244361",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_MALE",
     "iconName": "UI_AvatarIcon_Olorun",
     "featureTagGroupID": 10000105,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "15170455883655447385",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -6776,6 +6867,7 @@
     "scriptDataPathHash": "5593123940503998067"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "12188682113461278369",
     "gachaCardNameHash": "12167480479231797152",
     "id": 10000106,
@@ -6830,11 +6922,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "11435638603686583614",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_LADY",
     "iconName": "UI_AvatarIcon_Mavuika",
     "featureTagGroupID": 10000106,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "11232311656855342687",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -6850,6 +6942,7 @@
     "scriptDataPathHash": "3744219756526631032"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "15819172766474234780",
     "gachaCardNameHash": "2816135537682324142",
     "id": 10000107,
@@ -6904,11 +6997,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "12428876468405386550",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_GIRL",
     "iconName": "UI_AvatarIcon_Citlali",
     "featureTagGroupID": 10000107,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "14989284291308009648",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -6922,6 +7015,7 @@
     "scriptDataPathHash": "17851432353698653922"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "839878312214858442",
     "gachaCardNameHash": "4093428632469757633",
     "id": 10000108,
@@ -6976,11 +7070,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "2612777016591858643",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_GIRL",
     "iconName": "UI_AvatarIcon_Lanyan",
     "featureTagGroupID": 10000108,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "12305375464363696732",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -6994,6 +7088,7 @@
     "scriptDataPathHash": "17851432353698653922"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "8403269437958630236",
     "gachaCardNameHash": "10331657689298304730",
     "id": 10000109,
@@ -7048,11 +7143,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "5421816072053236135",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_GIRL",
     "iconName": "UI_AvatarIcon_Mizuki",
     "featureTagGroupID": 10000109,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "1250039375290895429",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -7066,6 +7161,7 @@
     "scriptDataPathHash": "17851432353698653922"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "3820288404765847958",
     "gachaCardNameHash": "1755531328700336907",
     "id": 10000110,
@@ -7120,11 +7216,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "7608755710508591696",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_LOLI",
     "iconName": "UI_AvatarIcon_Iansan",
     "featureTagGroupID": 10000110,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "7452629061922997898",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -7138,6 +7234,7 @@
     "scriptDataPathHash": "1848978244376883498"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "2862894326733589331",
     "gachaCardNameHash": "2223427270800700974",
     "id": 10000111,
@@ -7192,11 +7289,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "3560318559036649063",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_GIRL",
     "iconName": "UI_AvatarIcon_Varesa",
     "featureTagGroupID": 10000111,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "16437974041458342594",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -7212,6 +7309,7 @@
     "scriptDataPathHash": "17851432353698653922"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "17579869495418341766",
     "gachaCardNameHash": "16736466733638114028",
     "id": 10000112,
@@ -7266,11 +7364,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "3960913054552185046",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_GIRL",
     "iconName": "UI_AvatarIcon_Escoffier",
     "featureTagGroupID": 10000112,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "7671202360456736919",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -7285,6 +7383,7 @@
     "scriptDataPathHash": "17851432353698653922"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "14209128313722567723",
     "gachaCardNameHash": "7059813617458716809",
     "id": 10000113,
@@ -7338,11 +7437,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "5714546680237424988",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_MALE",
     "iconName": "UI_AvatarIcon_Ifa",
     "featureTagGroupID": 10000113,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "6721242312505006457",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -7356,6 +7455,7 @@
     "scriptDataPathHash": "5593123940503998067"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "6990908030137387276",
     "gachaCardNameHash": "4273342930983865989",
     "CAPNJKODKKA": 1011401,
@@ -7411,11 +7511,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "16042086233591214886",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_GIRL",
     "iconName": "UI_AvatarIcon_SkirkNew",
     "featureTagGroupID": 10000114,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "15911142479408828185",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -7430,6 +7530,7 @@
     "scriptDataPathHash": "17851432353698653922"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "14504630307127039732",
     "gachaCardNameHash": "2477503541348535016",
     "CAPNJKODKKA": 1011501,
@@ -7485,11 +7586,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "17513402454042965397",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_BOY",
     "iconName": "UI_AvatarIcon_Dahlia",
     "featureTagGroupID": 10000115,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "7992447203599504801",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -7503,6 +7604,7 @@
     "scriptDataPathHash": "7535910857308706620"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "14343676667433759449",
     "gachaCardNameHash": "14541541532247268069",
     "CAPNJKODKKA": 1011601,
@@ -7558,11 +7660,11 @@
       "AVATAR_TAG_MOONPHASE"
     ],
     "KOKPFLNIEFM": "15211121405315490078",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_GIRL",
     "iconName": "UI_AvatarIcon_Ineffa",
     "featureTagGroupID": 10000116,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "10272030324456293757",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -7577,6 +7679,7 @@
     "scriptDataPathHash": "17851432353698653922"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "11729731487039213168",
     "BJBLGNLBAGN": "1624313762291403917",
     "gachaCardNameHash": "4524941024223920673",
@@ -7648,11 +7751,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "18141709575221492410",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_BOY",
     "iconName": "UI_AvatarIcon_MannequinBoy",
     "featureTagGroupID": 10000117,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "12910223007394097127",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -7667,6 +7770,7 @@
     "scriptDataPathHash": "7535910857308706620"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "10079513036452777321",
     "BJBLGNLBAGN": "9641604140649506579",
     "gachaCardNameHash": "9755303455145321813",
@@ -7738,11 +7842,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "6113719592439109479",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_GIRL",
     "iconName": "UI_AvatarIcon_MannequinGirl",
     "featureTagGroupID": 10000118,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "12910223007394097127",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -7785,7 +7889,7 @@
     "gachaImageNameHash": "3896165924353930826",
     "controllerPathRemoteHash": "15139435271464176848",
     "sideIconName": "UI_AvatarIcon_Side_Lauma",
-    "elementMastery": 200,
+    "elementMastery": 125,
     "weaponType": "WEAPON_CATALYST",
     "secondPropPriority": "FIGHT_PROP_ELEMENT_MASTERY",
     "controllerPathHash": "7886777290331130521",
@@ -7813,11 +7917,11 @@
       "AVATAR_TAG_MOONPHASE"
     ],
     "KOKPFLNIEFM": "16861968173950105097",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_LADY",
     "iconName": "UI_AvatarIcon_Lauma",
     "featureTagGroupID": 10000119,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "14058043586865682369",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -7831,6 +7935,7 @@
     "scriptDataPathHash": "3744219756526631032"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "8271581611469243190",
     "gachaCardNameHash": "4275939004884763798",
     "CAPNJKODKKA": 1012001,
@@ -7886,11 +7991,11 @@
       "AVATAR_TAG_MOONPHASE"
     ],
     "KOKPFLNIEFM": "2679542386792750157",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_MALE",
     "iconName": "UI_AvatarIcon_Flins",
     "featureTagGroupID": 10000120,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "15896276233825048527",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -7905,6 +8010,7 @@
     "scriptDataPathHash": "5593123940503998067"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "1036556968842359259",
     "gachaCardNameHash": "6141968372526936828",
     "CAPNJKODKKA": 1012101,
@@ -7960,11 +8066,11 @@
       "AVATAR_TAG_MOONPHASE"
     ],
     "KOKPFLNIEFM": "3931101030963257610",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_LOLI",
     "iconName": "UI_AvatarIcon_Aino",
     "featureTagGroupID": 10000121,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "2706965903138126777",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -8007,7 +8113,7 @@
     "gachaImageNameHash": "10112580406961915421",
     "controllerPathRemoteHash": "604250662180139272",
     "sideIconName": "UI_AvatarIcon_Side_Nefer",
-    "elementMastery": 100,
+    "elementMastery": 125,
     "weaponType": "WEAPON_CATALYST",
     "secondPropPriority": "FIGHT_PROP_CRITICAL_HURT",
     "controllerPathHash": "10896744922238220092",
@@ -8035,11 +8141,11 @@
       "AVATAR_TAG_MOONPHASE"
     ],
     "KOKPFLNIEFM": "16734950654555479630",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_LADY",
     "iconName": "UI_AvatarIcon_Nefer",
     "featureTagGroupID": 10000122,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "2473097388683440958",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -8054,6 +8160,7 @@
     "scriptDataPathHash": "3744219756526631032"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "18143723753219356177",
     "gachaCardNameHash": "16437459859517631480",
     "CAPNJKODKKA": 1012301,
@@ -8109,11 +8216,11 @@
       "AVATAR_TAG_HEXENZIRKEL"
     ],
     "KOKPFLNIEFM": "11923673450363750904",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_BOY",
     "iconName": "UI_AvatarIcon_Durin",
     "featureTagGroupID": 10000123,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "9752952163501172329",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -8128,6 +8235,7 @@
     "scriptDataPathHash": "7535910857308706620"
   },
   {
+    "elementMastery": 125,
     "isRangeAttack": true,
     "manekinPathHash": "2374107597927415630",
     "gachaCardNameHash": "1634056345842461830",
@@ -8184,11 +8292,11 @@
       "AVATAR_TAG_MOONPHASE"
     ],
     "KOKPFLNIEFM": "16500796862887924943",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_GIRL",
     "iconName": "UI_AvatarIcon_Jahoda",
     "featureTagGroupID": 10000124,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "11145236947271534141",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -8202,6 +8310,7 @@
     "scriptDataPathHash": "17851432353698653922"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "11974224000782837125",
     "gachaCardNameHash": "14171383691289140367",
     "CAPNJKODKKA": 1012501,
@@ -8257,11 +8366,11 @@
       "AVATAR_TAG_MOONPHASE"
     ],
     "KOKPFLNIEFM": "2737926417752337015",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_GIRL",
     "iconName": "UI_AvatarIcon_Columbina",
     "featureTagGroupID": 10000125,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "15742631717181816858",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -8276,6 +8385,7 @@
     "scriptDataPathHash": "17851432353698653922"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "1302923747968323646",
     "gachaCardNameHash": "16122436063694907044",
     "CAPNJKODKKA": 1012601,
@@ -8331,11 +8441,11 @@
       "AVATAR_TAG_MOONPHASE"
     ],
     "KOKPFLNIEFM": "5941697713071878424",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_LADY",
     "iconName": "UI_AvatarIcon_Zibai",
     "featureTagGroupID": 10000126,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "4181816396545772476",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -8350,6 +8460,7 @@
     "scriptDataPathHash": "3744219756526631032"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "10581320787100563363",
     "gachaCardNameHash": "4465341946821288212",
     "CAPNJKODKKA": 1012701,
@@ -8405,11 +8516,11 @@
       "AVATAR_TAG_MOONPHASE"
     ],
     "KOKPFLNIEFM": "11573948974079223098",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_BOY",
     "iconName": "UI_AvatarIcon_Illuga",
     "featureTagGroupID": 10000127,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "9396808840624684999",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -8423,6 +8534,7 @@
     "scriptDataPathHash": "7535910857308706620"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "9575511920866905790",
     "gachaCardNameHash": "15915464129999075616",
     "CAPNJKODKKA": 1012801,
@@ -8478,11 +8590,11 @@
       "AVATAR_TAG_HEXENZIRKEL"
     ],
     "KOKPFLNIEFM": "3957781868259395285",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_MALE",
     "iconName": "UI_AvatarIcon_Varka",
     "featureTagGroupID": 10000128,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "15508273939661431930",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -8497,6 +8609,7 @@
     "scriptDataPathHash": "5593123940503998067"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "6611669299376302383",
     "gachaCardNameHash": "3194622444123985571",
     "CAPNJKODKKA": 1012901,
@@ -8552,11 +8665,11 @@
       "AVATAR_TAG_HEXENZIRKEL"
     ],
     "KOKPFLNIEFM": "8389900030915027694",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_BOY",
     "iconName": "UI_AvatarIcon_Lohen",
     "featureTagGroupID": 10000129,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "2858510026183955294",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -8571,6 +8684,7 @@
     "scriptDataPathHash": "7535910857308706620"
   },
   {
+    "elementMastery": 125,
     "isRangeAttack": true,
     "manekinPathHash": "2195854552659594834",
     "gachaCardNameHash": "8240908808567362754",
@@ -8627,11 +8741,11 @@
       "AVATAR_TAG_MOONPHASE"
     ],
     "KOKPFLNIEFM": "6855282738103014636",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_GIRL",
     "iconName": "UI_AvatarIcon_Linnea",
     "featureTagGroupID": 10000130,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "13486227300948713423",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -8646,6 +8760,7 @@
     "scriptDataPathHash": "17851432353698653922"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "7937155599389639132",
     "gachaCardNameHash": "2085834008498197334",
     "CAPNJKODKKA": 1013101,
@@ -8701,11 +8816,11 @@
       "AVATAR_TAG_HEXENZIRKEL"
     ],
     "KOKPFLNIEFM": "2367779644077540909",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_LADY",
     "iconName": "UI_AvatarIcon_Nicole",
     "featureTagGroupID": 10000131,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "3863413443572953582",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -8719,6 +8834,7 @@
     "scriptDataPathHash": "3744219756526631032"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "15632417553018164889",
     "gachaCardNameHash": "12664853619857165157",
     "CAPNJKODKKA": 1013201,
@@ -8774,11 +8890,11 @@
       "AVATAR_TAG_HEXENZIRKEL"
     ],
     "KOKPFLNIEFM": "1973378531814582258",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_LOLI",
     "iconName": "UI_AvatarIcon_Prune",
     "featureTagGroupID": 10000132,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "7924014920898826302",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -8792,6 +8908,7 @@
     "scriptDataPathHash": "1848978244376883498"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "10076774485632963247",
     "gachaCardNameHash": "13772767213393614402",
     "CAPNJKODKKA": 1013301,
@@ -8847,11 +8964,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "8148988137505436829",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_GIRL",
     "iconName": "UI_AvatarIcon_MarionetteNew",
     "featureTagGroupID": 10000133,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "15905272285734078146",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -8866,6 +8983,8 @@
     "scriptDataPathHash": "17851432353698653922"
   },
   {
+    "elementMastery": 125,
+    "critical": 0.25,
     "isRangeAttack": true,
     "manekinPathHash": "1703147493065616116",
     "id": 10000134,
@@ -8909,7 +9028,7 @@
     "tags": [
       "None"
     ],
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_BOY",
     "iconName": "UI_AvatarIcon_PlayerBoy",
     "featureTagGroupID": 10000134,
@@ -8924,6 +9043,8 @@
     "scriptDataPathHash": "7535910857308706620"
   },
   {
+    "elementMastery": 125,
+    "critical": 0.25,
     "isRangeAttack": true,
     "manekinPathHash": "7613684033016298031",
     "id": 10000135,
@@ -8967,7 +9088,7 @@
     "tags": [
       "None"
     ],
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_GIRL",
     "iconName": "UI_AvatarIcon_PlayerGirl",
     "featureTagGroupID": 10000135,
@@ -8982,6 +9103,7 @@
     "scriptDataPathHash": "17851432353698653922"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "13314068706674022884",
     "gachaCardNameHash": "5067725385419162857",
     "CAPNJKODKKA": 1014001,
@@ -9036,11 +9158,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "18021185282500471778",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_GIRL",
     "iconName": "UI_AvatarIcon_Vodyanitsa",
     "featureTagGroupID": 10000140,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "14993227796473078714",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -9054,6 +9176,7 @@
     "scriptDataPathHash": "17851432353698653922"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "8866383459251507412",
     "gachaCardNameHash": "8348761164087446169",
     "CAPNJKODKKA": 1014301,
@@ -9109,11 +9232,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "16189451222753673884",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_GIRL",
     "iconName": "UI_AvatarIcon_Vesna",
     "featureTagGroupID": 10000143,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "14401717845459155025",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -9128,6 +9251,7 @@
     "scriptDataPathHash": "17851432353698653922"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "1480436975689549063",
     "gachaCardNameHash": "4579267354495945233",
     "CAPNJKODKKA": 1014801,
@@ -9183,11 +9307,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "13407985768385141645",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_BOY",
     "iconName": "UI_AvatarIcon_Alyosha",
     "featureTagGroupID": 10000148,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "16819741377292409020",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -9201,6 +9325,7 @@
     "scriptDataPathHash": "7535910857308706620"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "12509118869585475883",
     "gachaCardNameHash": "13464862790376013535",
     "CAPNJKODKKA": 1015001,
@@ -9256,11 +9381,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "2563276145158112903",
-    "chargeEfficiency": 10,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_GIRL",
     "iconName": "UI_AvatarIcon_Odette",
     "featureTagGroupID": 10000150,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "17418354977983553406",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -9275,6 +9400,7 @@
     "scriptDataPathHash": "17851432353698653922"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "16031473136027337254",
     "gachaCardNameHash": "12167480479231797152",
     "id": 10000901,
@@ -9317,11 +9443,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "13130696783899547126",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_LADY",
     "iconName": "UI_AvatarIcon_Mavuika",
     "featureTagGroupID": 10000023,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "11232311656855342687",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -9335,6 +9461,7 @@
     "scriptDataPathHash": "3744219756526631032"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "12640525244618095896",
     "gachaCardNameHash": "11608331368492836072",
     "id": 10000902,
@@ -9377,11 +9504,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "11730173154937148028",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_GIRL",
     "iconName": "UI_AvatarIcon_Hutao",
     "featureTagGroupID": 10000046,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "673890551631507546",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -9395,6 +9522,7 @@
     "scriptDataPathHash": "17851432353698653922"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "490751739228560146",
     "gachaCardNameHash": "14541541532247268069",
     "CAPNJKODKKA": 1011601,
@@ -9450,11 +9578,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "15211121405315490078",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_GIRL",
     "iconName": "UI_AvatarIcon_Ineffa",
     "featureTagGroupID": 10000116,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "10272030324456293757",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -9469,6 +9597,7 @@
     "scriptDataPathHash": "17851432353698653922"
   },
   {
+    "elementMastery": 125,
     "manekinPathHash": "11646068544421126215",
     "gachaCardNameHash": "14171383691289140367",
     "id": 10000904,
@@ -9511,11 +9640,11 @@
       "None"
     ],
     "KOKPFLNIEFM": "12229244796251331917",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_GIRL",
     "iconName": "UI_AvatarIcon_Columbina",
     "featureTagGroupID": 10000023,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "coopPicNameHash": "15742631717181816858",
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
@@ -9529,6 +9658,7 @@
     "scriptDataPathHash": "17851432353698653922"
   },
   {
+    "elementMastery": 125,
     "AKGABJMLFMC": true,
     "manekinPathHash": "7797482696347948470",
     "BJBLGNLBAGN": "1624313762291403917",
@@ -9572,11 +9702,11 @@
     "manekinJsonConfigHash": "14486177466284261522",
     "descTextMapHash": 1267039388,
     "prefabPathRagdollHash": "12314765477679924728",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_BOY",
     "iconName": "UI_AvatarIcon_PlayerBoy",
     "featureTagGroupID": 10000001,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
     "useType": "AVATAR_FORMAL",
@@ -9588,6 +9718,7 @@
     "scriptDataPathHash": "7535910857308706620"
   },
   {
+    "elementMastery": 125,
     "AKGABJMLFMC": true,
     "manekinPathHash": "10096465003522378587",
     "BJBLGNLBAGN": "9641604140649506579",
@@ -9631,11 +9762,11 @@
     "manekinJsonConfigHash": "13566217079649051865",
     "descTextMapHash": 202718524,
     "prefabPathRagdollHash": "8392477751541073771",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "bodyType": "BODY_GIRL",
     "iconName": "UI_AvatarIcon_PlayerGirl",
     "featureTagGroupID": 10000001,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "staminaRecoverSpeed": 25,
     "avatarIdentityType": "AVATAR_IDENTITY_NORMAL",
     "useType": "AVATAR_FORMAL",
@@ -11477,7 +11608,7 @@
   {
     "featureTagGroupID": 10000136,
     "scriptDataPathHash": "7535910857308706620",
-    "elementMastery": 100,
+    "elementMastery": 125,
     "qualityType": "QUALITY_ORANGE",
     "prefabPathHash": "18330751666650641539",
     "firstPropPriority": "FIGHT_PROP_CRITICAL",
@@ -11492,7 +11623,7 @@
     "iconName": "UI_AvatarIcon_Mitya",
     "combatConfigHash": "1232037728832791061",
     "ICHCEGHCFJE": 1111151993,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "imageName": "AvatarImage_Forward_Mitya",
     "bodyType": "BODY_BOY",
     "avatarPromoteRewardIdList": [
@@ -11534,7 +11665,7 @@
       5
     ],
     "controllerPathRemoteHash": "7829510123065364674",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "attackBase": 20.48200035095215,
     "gachaCardNameHash": "6298143420892606911",
     "prefabPathRemoteHash": "11701688363518989032",
@@ -11550,6 +11681,7 @@
     "EMIBHJLIOHL": "2963207757420091939"
   },
   {
+    "elementMastery": 125,
     "featureTagGroupID": 10000137,
     "scriptDataPathHash": "5593123940503998067",
     "qualityType": "QUALITY_PURPLE",
@@ -11565,7 +11697,7 @@
     "iconName": "UI_AvatarIcon_Valeriy",
     "combatConfigHash": "10025567381634854125",
     "ICHCEGHCFJE": 2900338897,
-    "critical": 0.05000000074505806,
+    "critical": 0.25,
     "imageName": "AvatarImage_Forward_Valeriy",
     "bodyType": "BODY_MALE",
     "avatarPromoteRewardIdList": [
@@ -11607,7 +11739,7 @@
       5
     ],
     "controllerPathRemoteHash": "15674892500494387049",
-    "chargeEfficiency": 1,
+    "chargeEfficiency": 1.8,
     "attackBase": 21.369600296020508,
     "gachaCardNameHash": "10567658228429505049",
     "prefabPathRemoteHash": "6966290313994669582",
